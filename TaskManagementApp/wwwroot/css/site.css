@@ -1,0 +1,9 @@
+
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4ecf7 100%);
+    min-height: 100vh;
+}
+
+.card {
+    border-radius: 8px;
+}
